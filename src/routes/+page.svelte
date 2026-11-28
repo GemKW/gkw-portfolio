@@ -2,7 +2,7 @@
 <section class="mx-auto max-w-3xl space-y-6">
   <div class="flex justify-center">
     <img
-      src="/images/data baddie!A wholeMEAL.jpeg"
+      src="/images/gempfp.png"
       alt="Gem K"
       class="w-40 h-40 rounded-full object-cover border-4 border-purple-600 dark:border-purple-400"
     />
