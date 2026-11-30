@@ -31,23 +31,25 @@
     <h2 class="text-2xl font-semibold">About Me</h2>
 
 
-    <!-- Paragraph 1 -->
+    
+  <!-- Paragraph 1 -->
   <p class="text-slate-600 dark:text-slate-300">
-    I am a recent Engineering Science graduate who transitioned into research analysis, monitoring, evaluation, accountability & learning (MEAL). I apply a systems engineering mindset to transform research and operational data into actionable evidence that supports better decision‑making, improved service delivery and stronger outcomes. By integrating these systematic principles into my approach, I emphasise structured problem‑solving, iterative design and continuous feedback loops. 
+    I am a recent Engineering Science graduate with a background in research analysis and an emerging focus on AI impact, evaluation and responsible AI development. I apply a systems engineering mindset to understanding complex systems, evaluating technological interventions and translating research and technical findings into actionable insights. My approach emphasises structured problem-solving, critical thinking and continuous feedback, with a particular interest in how AI can create meaningful improvements in the systems and communities it serves.
   </p>
 
-    <!-- Paragraph 2 -->
+  <!-- Paragraph 2 -->
   <p class="text-slate-600 dark:text-slate-300">
-    My work involves validating, harmonising and transforming datasets. Furthermore, I am experienced in using Excel, SQL, R and Python to build reproducible ETL pipelines & perform exploratory data analysis, cohort identification and outcome-focused modelling, thus supporting understanding of trends and system performance. I also develop Tableau & Power BI dashboards and analytical reports that translate complex data into clear insights for diverse stakeholders.
-
-    <!-- Paragraph 3 -->
-  <p class="text-slate-600 dark:text-slate-300">
-    I take a pragmatic, learning-oriented approach grounded in data quality, reproducibility and transparency, ensuring that analyses can be trusted and used for programme learning and improvement. I am comfortable translating findings into actionable recommendations and working across technical & non-technical teams. I also place strong emphasis on ethical data use, governance and privacy in data systems, particularly in sensitive settings.
+    My technical experience involves validating, harmonising and transforming datasets, alongside exploratory data analysis, cohort identification and outcome-focused modelling. I have applied Excel, SQL and R in data analysis workflows, with foundational Python experience. I am particularly interested in applying these capabilities to AI performance evaluation, impact measurement and assessing how AI systems influence outcomes, decision-making and service delivery.
   </p>
 
-    <!-- Paragraph 4 -->
+  <!-- Paragraph 3 -->
   <p class="text-slate-600 dark:text-slate-300">
-    Please find attached the projects I have worked on so far, along with the skills applied. I would welcome the opportunity to contribute to your organisation’s ecosystem by supporting evidence generation, learning frameworks and continuous improvement. I am particularly motivated by work that applies practical, human‑centred and data‑informed solutions to complex challenges. My approach is guided by the Sustainable Development Goals, ensuring that innovation across various fields contributes to inclusive and lasting progress.
+    I bring a pragmatic, evidence-oriented approach grounded in analytical rigour, reproducibility and transparency. I am interested in looking beyond technical performance to understand the broader implications of AI adoption, including its effectiveness, accessibility, fairness and real-world value. I also place strong emphasis on ethical data use, privacy, governance and human oversight, recognising that meaningful innovation must account for both the opportunities technology creates and the people it affects.
+  </p>
+
+  <!-- Paragraph 4 -->
+  <p class="text-slate-600 dark:text-slate-300">
+    My experience in research and AI evaluation has strengthened my ability to assess complex information, compare model outputs, identify factual inaccuracies and provide structured, reasoned feedback. I am comfortable working across technical and non-technical teams, translating analytical findings into clear recommendations and approaching unfamiliar problems with curiosity and critical judgement. Please find attached examples of projects I have worked on, alongside the technical and analytical skills applied. I would welcome the opportunity to contribute to your organisation's ecosystem through research, AI evaluation, impact assessment and responsible innovation. I am particularly motivated by work that brings together systems thinking, human-centred engineering and evidence-informed approaches to understanding and maximising the positive impact of AI.
   </p>
   </section>
 
