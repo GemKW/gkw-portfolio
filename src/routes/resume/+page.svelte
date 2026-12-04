@@ -28,7 +28,7 @@
     <p class="font-semibold text-slate-600 dark:text-slate-300">
       Executive Director, SAGE Africa Foundation (Part-time, Hybrid)
     </p>
-    <p class="text-slate-600 dark:text-slate-300">September 2026 to Present</p>
+    <p class="text-slate-600 dark:text-slate-300">September 2026 – Present</p>
     <ul class="list-disc pl-6 space-y-1 text-slate-600 dark:text-slate-300">
       <li>Provide strategic leadership and organisational direction for a nonprofit focused on knowledge and resource sharing, capacity building and community empowerment.</li>
       <li>Design and oversee programme models that connect grassroots communities with education, skills development and economic opportunities.</li>
@@ -253,7 +253,8 @@
 
      <div class="space-y-1">
       <p class="font-bold text-slate-600 dark:text-slate-300">Juster Kangai</p>
-      <p class="text-slate-600 dark:text-slate-300">Founder & Chairperson of Sage Africa Foundation</p>
+      <p class="text-slate-600 dark:text-slate-300">Founder & Chairperson</p>
+      <p class="text-slate-600 dark:text-slate-300">Sage Africa Foundation</p>
       <a href="mailto:kangaiwaweru@gmail.com"
       class="text-blue-600 hover:underline dark:text-blue-400"
       >
