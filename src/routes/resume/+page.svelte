@@ -105,7 +105,7 @@
     March 2026
   </p>
   <p class="text-slate-600 dark:text-slate-300">
-    Relevant coursework: GenAI fundamentals; prompt engineering; model integration into software workflows; API integration; ethical AI practices; frontend development (VS Code, SvelteKit, TypeScript, JavaScript, HTML, Tailwind CSS).
+    Relevant coursework: GenAI fundamentals; prompt engineering; model integration into software workflows; API integration; ethical AI practices; digital safety & security; frontend development (VS Code, SvelteKit, TypeScript, JavaScript, HTML, Tailwind CSS).
   </p>
 
   <p class="font-semibold text-slate-600 dark:text-slate-300">
@@ -115,7 +115,7 @@
     February – March 2026
   </p>
   <p class="text-slate-600 dark:text-slate-300">
-    Relevant coursework: Structured & unstructured data handling; data validation; Python for data analysis; feature engineering; data visualisation & presentation; basic model evaluation; foundational predictive analytics.
+    Relevant coursework: Structured & unstructured data handling; data validation; Python for data analysis; feature engineering; data visualisation & presentation; data privacy; basic model evaluation; foundational predictive analytics.
   </p>
 
   <p class="font-semibold text-slate-600 dark:text-slate-300">
@@ -231,7 +231,7 @@
       <p class="font-bold text-slate-600 dark:text-slate-300">Richard Leibbrandt</p>
       <p class="text-slate-600 dark:text-slate-300">Summer Research Project Lead</p>
       <p class="text-slate-600 dark:text-slate-300">Lecturer, College of Science and Engineering,</p>
-      <p class="text-slate-600 dark:text-slate-300">Flinders University, Tonsley Campus</p>
+      <p class="text-slate-600 dark:text-slate-300">Flinders University, Tonsley Campus, South Australia</p>
       <a href="mailto:richard.leibbrandt@flinders.edu.au"
       class="text-blue-600 hover:underline dark:text-blue-400"
       >
@@ -253,8 +253,9 @@
 
      <div class="space-y-1">
       <p class="font-bold text-slate-600 dark:text-slate-300">Juster Kangai</p>
+      <p class="text-slate-600 dark:text-slate-300">Mentor</p>
       <p class="text-slate-600 dark:text-slate-300">Founder & Chairperson</p>
-      <p class="text-slate-600 dark:text-slate-300">Sage Africa Foundation</p>
+      <p class="text-slate-600 dark:text-slate-300">Sage Africa Foundation, Nairobi, Kenya</p>
       <a href="mailto:kangaiwaweru@gmail.com"
       class="text-blue-600 hover:underline dark:text-blue-400"
       >
